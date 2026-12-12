@@ -1,0 +1,11 @@
+# Merge this server block under `mcp_servers:` in ~/.hermes/config.yaml
+mcp_servers:
+  aii-fluid-memory:
+    command: "/opt/hermes/.venv/bin/python3"
+    args: ["/opt/data/aii_bundle/aii_hermes_mcp.py", "mcp-stdio"]
+    env:
+      AII_BRAIN_DB_PATH: "/opt/data/aii_bundle/data/brain.db"
+      AII_FTS5_DB_PATH: "/opt/data/aii_bundle/data/frontier_knowledge_645k.sqlite.gz"
+      AII_FTS5_CACHE_DIR: "/tmp/aii_fts5_cache"
+    timeout: 60
+    enabled: true
